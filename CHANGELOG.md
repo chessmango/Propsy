@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.3.1](https://github.com/chessmango/Propsy/compare/v4.3.0...v4.3.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/slack-go/slack to v0.36.0 ([a4d8240](https://github.com/chessmango/Propsy/commit/a4d8240290068ad367f7d8b5f451ee8957741b9d))
+* **deps:** update module github.com/slack-go/slack to v0.36.0 ([d0a1e9b](https://github.com/chessmango/Propsy/commit/d0a1e9b2100c1961d8b5978fcc6c6f0143f29f36))
+* **deps:** update module google.golang.org/api to v0.315.0 ([ed10900](https://github.com/chessmango/Propsy/commit/ed10900c27c3a0965020bd0253011a109da47e29))
+* **handler:** limit slash command recipients to leading mentions ([cd66a54](https://github.com/chessmango/Propsy/commit/cd66a54b7e2b10559481236f2210023c1b2c3896))
+
 ## [4.3.0](https://github.com/lalu-uk/Propsy/compare/v4.2.0...v4.3.0) (2026-10-30)
 
 
