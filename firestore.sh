@@ -19,8 +19,8 @@
 # and opens a PR changing the version and sha256 together, which CI then tests.
 # To do it by hand, take both from that file. Keep the two lines adjacent and
 # in this form: the Renovate rule matches them as a pair.
-EMULATOR_VERSION="1.22.0"
-EMULATOR_SHA256="9b6498b7f62714d67f48f59b3818883cd682dbcd46b9f59511de81c97bb5166c"
+EMULATOR_VERSION="1.23.0"
+EMULATOR_SHA256="05fc86a1b77fd2c2cb145b54a23755a48fdd990699aff2916b8d560bff55867a"
 EMULATOR_URL="https://storage.googleapis.com/firebase-preview-drop/emulator/cloud-firestore-emulator-v${EMULATOR_VERSION}.jar"
 
 # "localhost", not "127.0.0.1": on at least one dev machine (macOS), the
